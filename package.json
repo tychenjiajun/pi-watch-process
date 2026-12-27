@@ -1,6 +1,6 @@
 {
   "name": "pi-watch-process",
-  "version": "1.1.7",
+  "version": "1.1.8",
   "type": "module",
   "description": "Pi extension to manage CLI watch-mode processes (tsc --watch, jest --watch, etc.)",
   "main": "index.ts",
@@ -35,7 +35,7 @@
     "typebox": "*"
   },
   "devDependencies": {
-    "@earendil-works/pi-coding-agent": "^1.11.0",
+    "@earendil-works/pi-coding-agent": "^1.12.0",
     "typescript": "^7.1.2",
     "typebox": "^1.4.12"
   }
